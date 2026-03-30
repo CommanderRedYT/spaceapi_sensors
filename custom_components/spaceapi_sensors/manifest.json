@@ -1,0 +1,12 @@
+{
+  "domain": "spaceapi_sensors",
+  "name": "SpaceAPI Sensors",
+  "codeowners": [
+    "@CommanderRedYT"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/CommanderRedYT/spaceapi_sensors",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/CommanderRedYT/spaceapi_sensors/issues",
+  "version": "0.1.0"
+}

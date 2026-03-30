@@ -1,5 +1,5 @@
 {
-    "name": "ludeeus/integration_blueprint",
+    "name": "commanderredyt/spaceapi_sensors",
     "image": "mcr.microsoft.com/devcontainers/base:debian",
     "postCreateCommand": "scripts/setup",
     "forwardPorts": [
@@ -8,7 +8,9 @@
     "portsAttributes": {
         "8123": {
             "label": "Home Assistant",
-            "onAutoForward": "notify"
+            "onAutoForward": "notify",
+            "requireLocalPort": true,
+            "elevateIfNeeded": true
         }
     },
     "customizations": {
